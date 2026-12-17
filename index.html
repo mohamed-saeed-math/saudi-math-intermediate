@@ -173,7 +173,7 @@
   .btn-grade .ico{width:18px;height:18px;flex:0 0 18px}
 
   /* how */
-  .how{display:grid;gap:14px}
+  .how{display:grid;gap:14px;max-width:820px;margin-inline-end:auto}
   .how-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 18px}
   .how-card h3{font-size:1rem;margin-bottom:6px}
   .how-card p{font-size:.92rem;color:var(--ink-soft);line-height:1.85}
@@ -201,18 +201,6 @@
   .about-name .role{font-size:.86rem;color:var(--ink-soft);line-height:1.6;margin-top:2px}
   .about-card p{font-size:.96rem;color:var(--ink-soft)}
   .about-card p + p{margin-top:14px}
-
-  /* placeholders — remove each one once the real detail is known */
-  .ph{
-    display:inline-block;background:#fdf3de;color:#7a5a12;
-    border:1px dashed #d3b169;border-radius:6px;
-    padding:0 7px;font-size:.9em;font-weight:500;
-  }
-  .ph-block{
-    display:block;background:#fdf3de;color:#7a5a12;
-    border:1px dashed #d3b169;border-radius:10px;
-    padding:12px 14px;font-size:.9rem;font-weight:500;line-height:1.8;
-  }
 
   /* cta */
   .cta{margin-top:64px;background:linear-gradient(180deg,#12544a,#0a3a30);color:#fff;padding:52px 0}
@@ -243,7 +231,7 @@
   }
   @media (min-width:1000px){
     .grades{grid-template-columns:repeat(3,1fr);gap:18px}
-    .how{grid-template-columns:repeat(4,1fr)}
+    .how{grid-template-columns:repeat(2,1fr)}
     .hero h1{max-width:22ch}
   }
   @media (prefers-reduced-motion:reduce){
@@ -289,7 +277,6 @@
       </div>
       <ul class="hero-points">
         <li>حصص أونلاين</li>
-        <li>فردي أو مجموعة صغيرة</li>
         <li>متابعة على كتاب الطالب</li>
       </ul>
       </div>
@@ -442,7 +429,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2>كيف تكون الحصة؟</h2>
-        <p class="sub">كل التفاصيل تُتفق عليها قبل البداية، على واتساب.</p>
+        <p class="sub">الحصة أونلاين، والشغل كله على كتاب الطالب نفسه: نشرح الدرس من الكتاب، ونحل تدريباته، وأي سؤال بين الحصص ابعته على واتساب.</p>
       </div>
       <div class="how">
         <div class="how-card">
@@ -450,16 +437,8 @@
           <p>الحصة بالصوت والصورة، من البيت وبدون مواصلات.</p>
         </div>
         <div class="how-card">
-          <h3>فردي أو مجموعة صغيرة</h3>
-          <p>حصة خاصة للطالب، أو مجموعة صغيرة عددها <span class="ph">[عدد الطلاب في المجموعة]</span>.</p>
-        </div>
-        <div class="how-card">
-          <h3>مدة الحصة</h3>
-          <p><span class="ph">[مدة الحصة بالدقائق]</span>، وتُحدَّد حسب المرحلة والموضوع.</p>
-        </div>
-        <div class="how-card">
           <h3>على كتاب الطالب</h3>
-          <p>الشرح يتبع كتاب الطالب المقرر على الطالب في مدرسته، مع حل تدريباته.</p>
+          <p>الشرح يتبع كتاب الطالب المقرر على الطالب في مدرسته.</p>
         </div>
       </div>
     </div>
@@ -479,9 +458,8 @@
             <p class="role">مدرّس رياضيات — المرحلة المتوسطة</p>
           </div>
         </div>
-        <p>مدرّس رياضيات، والشرح مبني على منهج الرياضيات للمرحلة المتوسطة في السعودية وكتاب الطالب المقرر على الطالب.</p>
-        <!-- [PLACEHOLDER] bio: المؤهل، سنوات الخبرة، المراحل التي درّستها -->
-        <p class="ph-block">[نبذة قصيرة: المؤهل، سنوات الخبرة، والمراحل التي درّستها]</p>
+        <p>مدرّس رياضيات بخبرة 6 سنوات في تدريس منهج المرحلة المتوسطة في السعودية، أونلاين.</p>
+        <p>الشرح مبني على كتاب الطالب نفسه: الدرس من الكتاب، ثم حل تدريباته مع الطالب.</p>
       </div>
       <aside class="about-aside">
         <h3>تحب تبدأ؟</h3>
