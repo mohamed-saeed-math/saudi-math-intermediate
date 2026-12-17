@@ -139,6 +139,7 @@
   /* grades */
   .grades{display:grid;gap:16px}
   .grade{
+    display:flex;flex-direction:column;
     background:var(--card);border:1px solid var(--line);border-radius:18px;
     padding:22px 20px;box-shadow:var(--shadow);
   }
@@ -154,12 +155,22 @@
   }
 
   /* what comes with the lessons, inside each grade card */
-  .includes{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+  .includes{margin-top:18px;margin-bottom:14px;padding-top:14px;border-top:1px solid var(--line)}
   .includes h4{font-size:.78rem;font-weight:600;color:var(--ink-soft);margin-bottom:10px}
   .includes ul{display:grid;grid-template-columns:1fr 1fr;gap:8px}
   .includes li{background:#f7f5f0;border:1px solid #ece6db;border-radius:10px;padding:9px 11px}
   .includes b{display:block;font-size:.88rem;font-weight:600;line-height:1.5}
   .includes span{display:block;font-size:.76rem;color:var(--ink-soft);line-height:1.6;margin-top:1px}
+
+  /* per-grade subscribe button */
+  .btn-grade{
+    display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
+    margin-top:auto;min-height:48px;padding:10px 16px;border-radius:12px;
+    background:#fff;border:1.5px solid var(--green);color:var(--green);
+    font-size:.95rem;font-weight:700;line-height:1.4;text-decoration:none;
+  }
+  .btn-grade:hover{background:#eff5f2}
+  .btn-grade .ico{width:18px;height:18px;flex:0 0 18px}
 
   /* how */
   .how{display:grid;gap:14px}
@@ -343,6 +354,10 @@
               <li><b>الامتحانات</b><span>امتحانات دورية على المنهج</span></li>
             </ul>
           </div>
+          <a class="btn btn-grade" href="https://wa.me/201007269530?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7" rel="noopener">
+            اشتراك في الأول المتوسط
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg>
+          </a>
         </article>
 
         <article class="grade">
@@ -376,6 +391,10 @@
               <li><b>الامتحانات</b><span>امتحانات دورية على المنهج</span></li>
             </ul>
           </div>
+          <a class="btn btn-grade" href="https://wa.me/201007269530?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7" rel="noopener">
+            اشتراك في الثاني المتوسط
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg>
+          </a>
         </article>
 
         <article class="grade">
@@ -409,6 +428,10 @@
               <li><b>الامتحانات</b><span>امتحانات دورية على المنهج</span></li>
             </ul>
           </div>
+          <a class="btn btn-grade" href="https://wa.me/201007269530?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7" rel="noopener">
+            اشتراك في الثالث المتوسط
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg>
+          </a>
         </article>
 
       </div>
